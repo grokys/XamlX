@@ -1,0 +1,10 @@
+﻿<ProjectConfiguration>
+  <Settings>
+    <AdditionalFilesToIncludeForProject>
+      <Value>..\TestClasses\bin\Debug\netstandard2.0\**.*</Value>
+    </AdditionalFilesToIncludeForProject>
+    <ImplicitProjectDependencyPathsRelativeToSolutionDirectory>
+      <Value>tests\TestClasses\TestClasses.csproj:netstandard2.0</Value>
+    </ImplicitProjectDependencyPathsRelativeToSolutionDirectory>
+  </Settings>
+</ProjectConfiguration>

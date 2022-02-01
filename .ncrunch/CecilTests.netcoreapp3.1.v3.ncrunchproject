@@ -1,0 +1,10 @@
+﻿<ProjectConfiguration>
+  <Settings>
+    <AdditionalFilesToIncludeForProject>
+      <Value>..\TestClasses\bin\Debug\netcoreapp3.1\**.*</Value>
+    </AdditionalFilesToIncludeForProject>
+    <ImplicitProjectDependencyPathsRelativeToSolutionDirectory>
+      <Value>tests\TestClasses\TestClasses.csproj:netcoreapp3.1</Value>
+    </ImplicitProjectDependencyPathsRelativeToSolutionDirectory>
+  </Settings>
+</ProjectConfiguration>

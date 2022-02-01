@@ -1,0 +1,10 @@
+﻿<ProjectConfiguration>
+  <Settings>
+    <AdditionalFilesToIncludeForProject>
+      <Value>..\TestClasses\bin\Debug\net47\**.*</Value>
+    </AdditionalFilesToIncludeForProject>
+    <ImplicitProjectDependencyPathsRelativeToSolutionDirectory>
+      <Value>tests\TestClasses\TestClasses.csproj:net47</Value>
+    </ImplicitProjectDependencyPathsRelativeToSolutionDirectory>
+  </Settings>
+</ProjectConfiguration>
